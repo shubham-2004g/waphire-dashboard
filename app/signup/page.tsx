@@ -44,7 +44,7 @@ export default function SignupPage() {
           placeholder="Email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full rounded border p-2"
+          className="w-full rounded border p-2 text-gray-900 placeholder:text-gray-400"
           required
         />
 
